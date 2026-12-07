@@ -1,6 +1,11 @@
 {
-  "appName": "Web App",
-  "packageName": "com.example.webapp",
-  "orientation": "auto",
-  "permissions": ["internet", "network_state"]
+  "appName": "CAM PROJECT",
+  "packageName": "com.web2apk.camproject9efv",
+  "orientation": "portrait",
+  "permissions": [
+    "camera",
+    "video",
+    "audio",
+    "file_manager"
+  ]
 }
